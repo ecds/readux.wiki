@@ -1,12 +1,22 @@
 Readux has two sets of annotations:
-Case 1:  OCR Text as Annotations on a IIIF canvas/image
-Case 2:  Scholarly commentary annotations on OCR Text.
+- Case 1:  OCR Text as Annotations on a IIIF canvas/image
+- Case 2:  Scholarly commentary annotations on OCR Text.
 
 I'm working so hard to figure out the *right* way to model both of these sets of annotations in the IIIF manifest and using the web annotation standard because I think if we get it right we can use the same manifest for all 3 reading/publishing use cases:  Readux, IIIF Export, and Jekyll.
 
-Case 1a -- the OCR text annotations -- is common in IIIF and straightforward.  The body of the annotation is the OCR text as text (TODO argue over html vs text); the target is either an svgSelector or a FragmentSelector as svg (i.e. svgView(viewBox(50,50,640,480)) ) that specifies the box the OCR text belongs to.
+### Case 1a -- OCR text annotations 
+OCR text annotations are common and straightforward in IIIF.  The body of the annotation is the OCR text as text (TODO discuss html vs text); the target is either an `svgSelector` or a `FragmentSelector` as svg (i.e. `svgView(viewBox(50,50,640,480))` ) that specifies the box the OCR text belongs to.
 
-Case 1b is the selectable OCR text that Readux (and Readux only of our 3 publishing platforms) displays.  Possibly this could be combined with Case 1a if we resolve text vs html for the body.
+```
+example json for this goes here
+```
+
+### Case 1b -- selectable OCR text
+Selectable OCR text is the html overlay that Mirador-in-Readux (and Readux only of our 3 publishing platforms) displays.  Possibly this could be combined with Case 1a if we resolve text vs html for the body.  If the body was an html span would it work in both cases?  (TODO:  test.)
+
+```
+example json for this goes here
+```
 
 We should define how this works in each of our reading/publishing use cases:
 1)  Readux
@@ -16,17 +26,36 @@ See "The Biocrats" example at https://projectmirador.org/demo/advanced_features.
 3)  Jekyll
 To be defined.
 
-Case 2 -- Scholarly commentary annotations on OCR Text
-note:  I have serious concerns about the UI of *creating* these annotations in Readux, but that's outside the scope of this discussion.
+### Case 2 -- Scholarly commentary annotations on OCR Text
 
-note 1:  We could also treat the OCR text as a "resource" which is the body of the annotation in case 1, and the target in case 2.  I'm not sure if that helps anything or not, other than not duplicating the ocr text entry in the backend database.  Although overlapping text would have to be considered.
+The challenge here is that we are creating annotations against the OCR text, but want to show them in Mirador (read/publish scenario #2) which requires them to be a separate layer.  A question that came up was if an annotation could have multiple targets.  According to the [Web Annotation Principles](https://www.w3.org/TR/annotation-model/#web-annotation-principles):
+> Annotations have 1 or more Targets.
 
-note 2:  overlapping ocr text as targets could be addressed using the RangeSelector https://www.w3.org/TR/annotation-model/#range-selector
+[Example 9 in the spec](https://www.w3.org/TR/annotation-model/#cardinality-of-bodies-and-targets) shows an annotation with multiple targets.
+ 
+Rob Sanderson, an editor of the W3C Web Annotation Standard, suggested that we use `purpose` to differentiate the targets.  A `purpose` for a target is the same as an `motivation` for an annotation (The motivation for creating the annotation, or the *purpose* of including that particular resource in it); in fact they take the same list of options such as `tagging` or `commenting` or `painting`.
+
+From the [spec](https://www.w3.org/TR/annotation-model/#purpose-for-external-web-resources):
+> As well as Textual Bodies, External Web Resources may also be given a Motivation as to their inclusion within the Annotation. This is done using the Specific Resource pattern, as the purpose specifies the way in which the resource is used in the context of the Annotation in the same way as a Selector describes the segment or a State describes the representation.
+
+For our use case we would have two different `purpose`s:
+scholarly commentary on the image of the text would use `painting` (although that's not exactly the common use)
+scholarly commentary on the ocr text would use `commenting`
+
+```
+json example goes here
+```
+
+note 1:  I have serious concerns about the UI of *creating* these annotations in Readux, but that's outside the scope of this discussion.  We should figure this out *soon* because if a user can't or won't select the text layer (vs the image) to annotate, then much of this will be moot.
+
+note 2:  We could also treat the OCR text as a "resource" which is the body of the annotation in case 1, and the target in case 2.  I'm not sure if that helps anything or not, other than not duplicating the ocr text entry in the backend database.  Although overlapping text would have to be considered.
+
+note 3:  overlapping ocr text as targets could be addressed using the RangeSelector https://www.w3.org/TR/annotation-model/#range-selector
 
 
 How do Case 1 and Case 2 work together in the reading/publishing use cases?
 1)  Readux
-to be defined(?)
+to be defined(unless it is already?)
 2)  Mirador 
 2 Layers -- one for OCR Text and one for Scholarly Commentary.  End use can turn on or off each layer as desired.  Need to find a good 2 layered example to show.  Test it against Mirador 3.
 3)  Jekyll
