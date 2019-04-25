@@ -1,8 +1,9 @@
+### Introduction
 Readux has two sets of annotations:
 - Case 1:  OCR Text as Annotations on a IIIF canvas/image
 - Case 2:  Scholarly commentary annotations on OCR Text.
 
-I'm working so hard to figure out the *right* way to model both of these sets of annotations in the IIIF manifest and using the web annotation standard because I think if we get it right we can use the same manifest for all 3 reading/publishing use cases:  Readux, IIIF Export, and Jekyll.
+I'm working so hard to figure out the *right* way to model both of these sets of annotations in the IIIF manifest and using the web annotation standard because I think if we get it right we can use the same manifest for all 3 reading/publishing use cases:  Readux, IIIF Export, and Jekyll.  We have to get it right for IIIF, because we don't control the viewers; the other cases are more forgiving because we control the code that drives the viewing experience.  It would be nice, though, if our viewers -- Readux's Mirador extension and Jekyll export -- were generally useful to the IIIF community.  I think they can be.
 
 ### Case 1a -- OCR text annotations 
 OCR text annotations are common and straightforward in IIIF.  The body of the annotation is the OCR text as text (TODO discuss html vs text); the target is either an `svgSelector` or a `FragmentSelector` as svg (i.e. `svgView(viewBox(50,50,640,480))` ) that specifies the box the OCR text belongs to.
@@ -39,8 +40,8 @@ From the [spec](https://www.w3.org/TR/annotation-model/#purpose-for-external-web
 > As well as Textual Bodies, External Web Resources may also be given a Motivation as to their inclusion within the Annotation. This is done using the Specific Resource pattern, as the purpose specifies the way in which the resource is used in the context of the Annotation in the same way as a Selector describes the segment or a State describes the representation.
 
 For our use case we would have two different `purpose`s:
-scholarly commentary on the image of the text would use `painting` (although that's not exactly the common use)
-scholarly commentary on the ocr text would use `commenting`
+* scholarly commentary on the image of the text would use `painting` (although that's not exactly the common use)
+* scholarly commentary on the ocr text would use `commenting`
 
 ```
 json example goes here
@@ -52,7 +53,7 @@ note 2:  We could also treat the OCR text as a "resource" which is the body of t
 
 note 3:  overlapping ocr text as targets could be addressed using the RangeSelector https://www.w3.org/TR/annotation-model/#range-selector
 
-
+### Reading/Publishing
 How do Case 1 and Case 2 work together in the reading/publishing use cases?
 1)  Readux
 to be defined(unless it is already?)
