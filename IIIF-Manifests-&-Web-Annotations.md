@@ -3,10 +3,10 @@ Readux has two sets of annotations:
 - Case 1:  OCR Text as Annotations on a IIIF canvas/image
 - Case 2:  Scholarly commentary annotations on OCR Text.
 
-I'm working so hard to figure out the *right* way to model both of these sets of annotations in the IIIF manifest and using the web annotation standard because I think if we get it right we can use the same manifest for all 3 reading/publishing use cases:  Readux, IIIF Export, and Jekyll.  We have to get it right for IIIF, because we don't control the viewers; the other cases are more forgiving because we control the code that drives the viewing experience.  It would be nice, though, if our viewers -- Readux's Mirador extension and Jekyll export -- were generally useful to the IIIF community.  I think they can be.
+I'm working hard to figure out the *right* way to model both of these sets of annotations in the IIIF manifest and using the web annotation standard because I think if we get it right we can use the same manifest for all three reading/publishing use cases:  Readux, IIIF Export, and Jekyll Export.  We have to get it right for IIIF, because we don't control the viewers; the other cases are more forgiving because we control the code that drives the viewing experience.  It would be nice, though, if our viewers -- Readux's Mirador extension and Jekyll export -- were generally useful to the IIIF community.  I think they can be.
 
 ### Case 1a -- OCR text annotations 
-OCR text annotations are common and straightforward in IIIF.  The body of the annotation is the OCR text as text (TODO discuss html vs text); the target is either an `svgSelector` or a `FragmentSelector` as svg (i.e. `svgView(viewBox(50,50,640,480))` ) that specifies the box the OCR text belongs to.
+OCR text annotations are common and straightforward in IIIF.  The body of the annotation is the OCR text as text (TODO discuss html vs plaintext); the target is either an `SvgSelector` or a `FragmentSelector` as svg (i.e. `svgView(viewBox(50,50,640,480))` ) that specifies the box the OCR text belongs to.
 
 ```
 example json for this goes here
