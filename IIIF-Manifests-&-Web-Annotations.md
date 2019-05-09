@@ -64,3 +64,14 @@ to be defined(unless it is already?)
 2 Layers -- one for OCR Text and one for Scholarly Commentary.  End use can turn on or off each layer as desired.  Need to find a good 2 layered example to show.  Test it against Mirador 3.
 3)  Jekyll
 To be defined.
+
+## Discussion after Wednesday's meeting
+The tentative conclusion from Wednesday's meeting was
+* OCR Text is presented within Readux as an HTML overlay on OpenSeadragon.  Not only does this already work and match Readux 1's functionality, it gives us a handle on an X(HT)ML document to work with.
+* Scholarly commentary can be modeled as an annotation with two targets:
+  * IIIF-flavored target pointing to a region of the image supporting the text being commented upon.  This can use the `oa:choice` selectors to include both
+    * an `item` `svgSelector` expressing the Tetris-shaped regions of text being annotated, and
+    * a `default` `FragmentSelector` with the rectangle containing the all the words being annotated (plus some) for use as a fall-back for viewers.
+  * An XML-flavored target pointing to the region of text being annotated (in 1b).  It's not clear to me (@benwbrum) whether the full HTML document is being loaded into OSD or whether individual word spans are being loaded, but the target of the annotation could reference either of
+    * The range of the HTML document representing the text of the page
+    * The range of the ALTO XML text used to create the HTML 
