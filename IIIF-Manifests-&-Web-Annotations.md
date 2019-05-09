@@ -6,14 +6,17 @@ Readux has two sets of annotations:
 I'm working hard to figure out the *right* way to model both of these sets of annotations in the IIIF manifest and using the web annotation standard because I think if we get it right we can use the same manifest for all three reading/publishing use cases:  Readux, IIIF Export, and Jekyll Export.  We have to get it right for IIIF, because we don't control the viewers; the other cases are more forgiving because we control the code that drives the viewing experience.  It would be nice, though, if our viewers -- Readux's Mirador extension and Jekyll export -- were generally useful to the IIIF community.  I think they can be.
 
 ### Case 1a -- OCR text annotations 
-OCR text annotations are common and straightforward in IIIF.  The body of the annotation is the OCR text as text (TODO discuss html vs plaintext); the target is either an `SvgSelector` or a `FragmentSelector` as svg (i.e. `svgView(viewBox(50,50,640,480))` ) that specifies the box the OCR text belongs to.
+OCR text annotations are common and straightforward in IIIF.  The body of the annotation is the OCR text as plaintext or HTML; the target is a region of the image expressed as either a simple `FragmentSelector` or an `oa:choice` of either an `SvgSelector` or a `FragmentSelector`.  These targets are both rectangular regions that specify the bounding box around the OCR text.  These annotations are displayable in IIIF viewers and exports; while they may not have advanced Readux-flavored functionality in out-of-the-box viewers, they will nevertheless present the OCR text on top of an image.
 
 ```
 example json for this goes here
 ```
 
 ### Case 1b -- selectable OCR text
-Selectable OCR text is the html overlay that Mirador-in-Readux (and Readux only of our 3 publishing platforms) displays.  Possibly this could be combined with Case 1a if we resolve text vs html for the body.  If the body was an html span would it work in both cases?  (TODO:  test.)
+
+Selectable OCR text same OCR text as in Case 1a, but displayed within Readux in a viewer allowing scholars to select and comment on it more naturally.  It mirrors the Readux 1 functionality, and is not concerned with display outside of Readux.  This format is vital to Readux as an editing (or in IIIF terminology, "annotation authoring") platform. 
+
+This could be combined with Case 1a or kept independent of Case 1a.
 
 ```
 example json for this goes here
