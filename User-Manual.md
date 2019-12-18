@@ -45,3 +45,64 @@ Readux offers users two ways to browse digitized works: collections, and volumes
 
 ## What Is IIIF? What Are IIIF Manifests?
 
+[JOANNA]
+
+# Annotation
+
+To annotate volumes in Readux, you need to be logged in. Otherwise, you will only have access to the pointer tooltip in the upper left corner of the viewer:
+
+[image for tool tip without login]
+
+Once logged in, users can see the full range of annotation tooltips:
+
+[image for all tool tips]
+
+To perform an annotation, select the appropriate tooltip and then click and drag on the image to select either a region of the page or the text. Readux offers a range of tooltips for annotating a page region: rectangle, circle, freeform, polygon and point selectors. At the time of this writing, there is bug that causes all shape selectors to save as rectangles some of the time but this should be resolved in a future release.
+
+Selecting text requires use of the OCR (optical character recognition) tooltip: [image for OCR tooltip] After clicking on the tooltip, you can click and drag across the text to access the text data as it is overlaid on top of the page image. If you decide to cancel a selection, you may notice the text is still selected and you may be unable to select new text. To resolve this, simply click anywhere outside the viewer, re-select the OCR tooltip and begin annotating once more.
+
+Once a page region or text portion is selected, an annotation window will appear. The annotation window supports rich text formatting as well as multimedia annotations.
+
+[image for annotation window]
+
+You can embed an image or a video by clicking on the appropriate icon in the annotation window and supply a link to where the image or video is served from. Readux does not enable upload of images so you will need ensure your content is hosted somewhere that can be accessed via link.
+
+A future release of Readux will enable the use of tags attached to annotations.
+
+Another future feature of Readux is the ability to add embed links to related pages in a volume to an annotation. A user will be able to perform a full-text search on the volume and select a relevant page to link to. The annotation will then contain a shortened link to that page.
+
+# Export
+
+Readux is designed to make it easy to take your annotations with you. After making annotations, you will need to refresh your browser before you can export. Following a refresh, click on the &quot;Export annotations&quot; button in the left side panel under &quot;Actions.&quot;
+
+Readux offers three forms of export:
+
+- IIIF bundle for preservation
+- Jekyll bundle for personal hosting
+- GitHub reposistory with a Jekyll site
+
+## IIIF Bundle
+
+The IIIF bundle is zip file containing the a series of data files that represent the volume. It includes a IIIF manifest for the digitized book and an annotation list for each page that includes both the encoded text of the book and annotations created by the user who created this export. This bundle can be used to archive the recognized text and annotations for preservation and future access.
+
+## Jekyll Bundle
+
+The Jekyll bundle for personal hosting is a zip file containing a complete website for the volume that is powered by the Jekyll web framework. [Jekyll](https://jekyllrb.com/) is a static site generator that uses the Ruby programming language to produce web pages with fixed content. The bundle is designed for deployment to a server of your choice but you can easily host it for free on GitHub by selecting the third option &quot;Publish Jekyll site on GitHub.&quot;
+
+## GitHub Repository
+
+Publishing directly to Github requires that you are logged in using a GitHub account. A future release of Readux will enable users to link their GitHub accounts to other social media logins but as of now, you must use GitHub to sign in if you want to export an annotated edition directly to GitHub.
+
+After the export processes completes, a page will appear with two links. The first is the to the GitHub repository where all the code is stored. The second is link to your newly generated website.
+
+[image for links after export]
+
+Exported volumes are complete websites all of the volume&#39;s pages and annotations. They use a left-side drawer for navigation:
+
+[image of readux exported site]
+
+To export a volume to GitHub, you simply need to provide a name for the code [repository](https://help.github.com/en/github/getting-started-with-github/github-glossary#repository). This name should be unique among the repositories under your account, otherwise you will encounter an error when trying to export. You can find a list under the &quot;Repositories&quot; tab on your Github profile page:
+
+[image for github repos]
+
+You can easily [edit the content](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository) of your exported site and after a brief period of time (typically 1-5 minutes), you will see the updated changes on your published site.
