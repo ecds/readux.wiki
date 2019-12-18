@@ -45,6 +45,10 @@ Readux offers users two ways to browse digitized works: collections, and volumes
 
 ## What Is IIIF? What Are IIIF Manifests?
 
+The International Image Interoperability Framework (IIIF) is a protocol for enabling access to and interaction with images and information about them (their metadata). IIIF makes it possible for an application, like Readux, to display digitized works stored and made accessible by different archives. IIIF Manifests are files that mark up information about an image so that the works they represent can be interpreted and displayed. A growing list of leading libraries and archives are using IIIF to encourage wider access to their digitized materials.
+
+Readux uses IIIF so that digitized works from multiple libraries can be accessed side by side in collections and volumes on a Readux site. When site administrators import volumes into Readux they do so by ingesting the IIIF manifest maintained by the digitized work’s host archive. This makes it possible to display the work’s images and information about the work in Readux. Readux also creates a new IIIF manifest for the work that references the original manifest and incorporates any additions or revisions to the information about the work made by the site administrators to improve its display in the Readux site. Readux also creates a IIIF manifest for each collection of volumes, displaying information about the collection and its contents. Both of these manifests are accessible from the “URLs” section to the right of the browsing interface for a volume on its landing page.
+
 # Logging In:
 
 ## Image one - Login
