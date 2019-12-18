@@ -191,7 +191,7 @@ To confirm this is correct, go to <link>.
 
 To annotate volumes in Readux, you need to be logged in. Otherwise, you will only have access to the pointer tooltip in the upper left corner of the viewer:
 
-[image for tool tip without login]
+![Logged Out Tooltips](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_two_tooltips.png "Logged Out Tooltips")
 
 Once logged in, users can see the full range of annotation tooltips:
 
