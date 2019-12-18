@@ -76,9 +76,9 @@ Readux offers users two ways to browse digitized works: collections, and volumes
 ``` 
 Hello from Readux!
 
-You're receiving this e-mail because user _**your username**_ has given yours as an e-mail address to connect their account.
+You're receiving this e-mail because user <your username> has given yours as an e-mail address to connect their account.
 
-To confirm this is correct, go to _**link**_.
+To confirm this is correct, go to <link>.
 ```
 
 -
