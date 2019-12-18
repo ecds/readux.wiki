@@ -195,15 +195,16 @@ To annotate volumes in Readux, you need to be logged in. Otherwise, you will onl
 
 Once logged in, users can see the full range of annotation tooltips:
 
-[image for all tool tips]
+![All Tooltips](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_all_tooltips.png "All Tooltips")
 
 To perform an annotation, select the appropriate tooltip and then click and drag on the image to select either a region of the page or the text. Readux offers a range of tooltips for annotating a page region: rectangle, circle, freeform, polygon and point selectors. At the time of this writing, there is bug that causes all shape selectors to save as rectangles some of the time but this should be resolved in a future release.
 
-Selecting text requires use of the OCR (optical character recognition) tooltip: [image for OCR tooltip] After clicking on the tooltip, you can click and drag across the text to access the text data as it is overlaid on top of the page image. If you decide to cancel a selection, you may notice the text is still selected and you may be unable to select new text. To resolve this, simply click anywhere outside the viewer, re-select the OCR tooltip and begin annotating once more.
+Selecting text requires use of the OCR (optical character recognition) tooltip: ![OCR Tooltip](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ocr_tooltip.png "OCR Tooltip")
+ After clicking on the tooltip, you can click and drag across the text to access the text data as it is overlaid on top of the page image. If you decide to cancel a selection, you may notice the text is still selected and you may be unable to select new text. To resolve this, simply click anywhere outside the viewer, re-select the OCR tooltip and begin annotating once more.
 
 Once a page region or text portion is selected, an annotation window will appear. The annotation window supports rich text formatting as well as multimedia annotations.
 
-[image for annotation window]
+![Annotation Window](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_anno_window.png "Annotation Window")
 
 You can embed an image or a video by clicking on the appropriate icon in the annotation window and supply a link to where the image or video is served from. Readux does not enable upload of images so you will need ensure your content is hosted somewhere that can be accessed via link.
 
@@ -235,14 +236,14 @@ Publishing directly to Github requires that you are logged in using a GitHub acc
 
 After the export processes completes, a page will appear with two links. The first is the to the GitHub repository where all the code is stored. The second is link to your newly generated website.
 
-[image for links after export]
+![Export Links](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_export_links.png "Export Links")
 
 Exported volumes are complete websites all of the volume&#39;s pages and annotations. They use a left-side drawer for navigation:
 
-[image of readux exported site]
+![Exported Website](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_export_website.png "Exported Website")
 
 To export a volume to GitHub, you simply need to provide a name for the code [repository](https://help.github.com/en/github/getting-started-with-github/github-glossary#repository). This name should be unique among the repositories under your account, otherwise you will encounter an error when trying to export. You can find a list under the &quot;Repositories&quot; tab on your Github profile page:
 
-[image for github repos]
+![GitHub Repositories](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_repos.png "GitHub Repositories")
 
 You can easily [edit the content](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository) of your exported site and after a brief period of time (typically 1-5 minutes), you will see the updated changes on your published site.
