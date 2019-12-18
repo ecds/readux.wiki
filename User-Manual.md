@@ -173,10 +173,11 @@ To confirm this is correct, go to <link>.
 - From this section you can choose links that take you to more resources.
     - First, you can view the PDF of the volume that you are browsing.
     - Second, you can export a citation in RIS format. Major reference/citation manager applications, like Zotero, Citavi, Mendeley, and EndNote can export and import citations in this format.
-    - Then, only if you have created personal annotations, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can export a IIIF bundle, or Jekyll site \&lt;link to export information\&gt;.
-    - Finally, you will see a &quot;Send to Voyant&quot; button, which creates a plain text corpus from the volume&#39;s OCR data and exports it directly to Voyant-tools, a web-based text analysis and reading environment, through which you can explore themes in the text.
+    - Then, only if you have created personal annotations, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can export a IIIF bundle, or Jekyll site **link to export information**.
+    - Finally, you will see a _Send to Voyant_ button, which creates a plain text corpus from the volume's OCR data and exports it directly to Voyant-tools, a web-based text analysis and reading environment, through which you can explore themes in the text.
 ## URLs:
-    - The final section in the right sidebar is the &quot;URLs&quot; section, where you will find stable URLs that you can use for referencing sections of the volume, or linking back to them.  The links will update as you navigate the volume, and all are equiped with a &quot;Copy&quot; button that you can use to copy the link quickly for reference.
+
+- The final section in the right sidebar is the "URLs" section, where you will find stable URLs that you can use for referencing sections of the volume, or linking back to them.  The links will update as you navigate the volume, and all are equipped with a "Copy" button that you can use to copy the link quickly for reference.
 
 ![URLs](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_URLs.png "URLs")
 
