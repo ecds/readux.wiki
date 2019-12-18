@@ -20,11 +20,14 @@ Readux offers users two ways to browse digitized works: collections, and volumes
 - From the home page of a Readux site, users can access collections in two ways.
   - By clicking on a &quot;featured collection&quot;—a collection the site&#39;s administrators have chosen to emphasize—at the top of the site&#39;s right-hand column.
   - By clicking on the &quot;Collections&quot; link in the site&#39;s navigation menu at the top of the page.
+![Readux Homepage](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_homepage.png "Readux Homepage")
 - The &quot;Collections&quot; page
   - Clicking on the collections link takes users to a page featuring all of the site&#39;s collections. Each collection has a title and an image representative of its contents.
   - The page also details how many volumes are in each collection.
+![Collections Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_collections.png "Collections Page")
   - Click on the entry for a collection to visit the landing page for that collection and browse the volumes it contains.
 - Browsing Collections
+![Collection Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_collection_landing_page.png "Collection Landing Page")
   - Clicking on a featured collection on the home page, or a collection on the collections page takes a user to the landing page for that collection, where a user can learn more about the collection and browse its contents.
   - Each collection page includes general information about the collection including a title, image, and short description describing the collection.
   - Each collection page also includes information about each volume the collection contains: an image, the title of the volume, and publication information such as the author, publication date, publisher, and city, and when the volume was added to Readux.
@@ -38,6 +41,7 @@ Readux offers users two ways to browse digitized works: collections, and volumes
   - From the home page users can also click on the &quot;Volumes&quot; link in thenavigation menu at the top of the page.
   - Users can also access volumes by clicking on the entry for a volume in the list on a collection landing page in which the volume is included.
 - Browsing volumes
+![Volume Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_volume_landing_page.png "Volume Landing Page")
   - Clicking on a volume brings up a landing page for the volume that provides information about the digitized work it represents and enables browsing and annotation.
   - Breadcrumbs at the top of the page offer links to the home page and, if the volume was accessed through a collection, the collections page and landing page for the collection in which the volume was accessed.
   - The volume&#39;s title appears beneath this and, under it, an interface for browsing the volume&#39;s pages.
