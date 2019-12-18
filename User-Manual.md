@@ -45,7 +45,163 @@ Readux offers users two ways to browse digitized works: collections, and volumes
 
 ## What Is IIIF? What Are IIIF Manifests?
 
-[JOANNA]
+# Logging In:
+
+## Image one - Login
+
+- --Logging into Readux unlocks additional functionality.  With a user account you gain access to the full set of Readux functions, including annotation and export.
+  - In addition to browsing and reading volumes with deep zoom, with an account you can annotate the volumes. You can add notes to the images and/or text on each page of a volume.  For more details on how to annotate see \&lt;add link to below with how to annotate\&gt;.
+  - Also, with a user account you can export your annotations and volumes that you annotate in multiple formats.  You will be able to preserve your annotations in a IIIF bundle or share them by means of a Jekyll website.  Readux allows you to either download the Jekyll website (for use on any hosting platform of your choice) or to export directly to a free GitHub pages website (with an authorized GitHub account).  For more details see \&lt;add link to below with how to export\&gt;.
+- --Start by clicking on the Login icon in the top right corner.
+
+## Image 2 – SignIn
+
+-
+  - Clicking on Login will direct you to the Sign In page, which lists your login options.
+  - You can log into Readux using a variety of third-party authorized accounts (currently Facebook, GitHub, Google/Gmail, and Twitter). These will be listed once you click Login, and you can choose your preferred third-party account.  Readux uses your third-party account id only to secure your Readux experience.  Readux gains access to your basic profile information (username and email address), but does not otherwise use your account.  The security token provided by your account secures your Readux login.
+    - Click on your preferred third-party account and log in through its provided menu.
+    - In Readux Beta 2.0 logging in with Github has the added benefit of allowing direct export of annotated Readux editions to a Github Pages hosted Jekyll website on your account.  If you log in with another third party account, you will need to download the Jekyll site and separately upload it to Github (or another hosting platform).
+- --Logging into your account the first time will redirect you to the Sign Up page
+
+## Image 3 – SignUp
+
+-
+  - The E-mail and Username fields will already be populated by your account information, but you can change them.
+    - The Username field will be your login in the future (through the Login button and third-party link on the Sign up page).
+    - The e-mail address that you enter in the E-mail field or that was pre-populated from your third-party account will get the confirmation link for your sign up and confirmation e-mails if you export editions. You will be able to change your e-mail address at any time later.
+  - The &quot;User Name to associate with Annotations&quot; field is a field with the name that you would want displayed as a signature on your annotations in Readux.  This could be a full name, initials, last name, etc.  This name can also be changed later.
+  - Finally, you need to agree to the Readux privacy statement and Terms of Use.
+  - Once you click Sign Up, you will need to confirm your account by clicking a confirmation link that will be sent to the e-mail address associated with your account (the e-mail address in the E-mail field).  The confirmation e-mail will say the following:
+
+``` Hello from Readux!
+
+You&#39;re receiving this e-mail because user \&lt;your username\&gt; has given yours as an e-mail address to connect their account.
+
+To confirm this is correct, go to \&lt;link\&gt;.```
+
+-
+  -
+    - If you do not see this e-mail, please check your SPAM folder!
+  - The link will take you to a page within Readux asking you to click a &quot;confirm&quot; button.
+  - Once you confirm your e-mail address, your account is complete!  You now have the ability to annotated and export editions!
+- --Once logged in you can click on the &quot;My Account&quot; button at any time.
+
+## Image 4 - MyAccountButton
+
+-
+  - This button will you direct you to your &quot;My Account&quot; page.
+  - From the &quot;My Account&quot; page you can change your &quot;User Name to associate with Annotations&quot; through the &quot;My Profile&quot; button or your E-mail address through the &quot;My Email&quot; button.
+- --If you are not logged in, you will only see the arrow under annotation tools.  Log in for the full set of tools.
+
+## Image 5 - NotLoggedIn
+
+# Browsing Volumes:
+
+- --In Readux you can browse the volumes and collections \&lt;add link to What are collections and What are volumes above\&gt; curated on your Readux instance.
+
+## Image 6 - SortButtons
+
+-
+  - You can sort a Collection page, or the All Volumes page, ascending or descending, by Title, Author, Date Published, or Date Added.
+  - To view and browse and individual volume, click on the thumbnail image or the title of the volume.
+- --Each volume contains two primary views, the individual page &quot;image view&quot; and the gallery &quot;thumbnails view&quot;.  You can toggle between them using the view tooltip.
+
+## Image 7 - ToggleViews
+
+-
+  - The gallery thumbnail view allows you to browse all the pages of the volume in small thumbnails to find the section you want.  Click on an individual thumbnail to go to that page in the image view.
+
+## Image 8 - GalleryTumbnailView
+
+-
+  - The image view shows an individual page, as well as a row of thumbnails at the bottom of the surrounding pages.
+
+## Image 9 – ImageView
+
+-
+  -
+    - From this view you can annotate the volume \&lt;link to annotate\&gt; or deep zoom on the image \&lt;link to deep zoom\&gt;.
+    - You can toggle the row of thumbnails at the bottom by clicking on the three white dots in the center above the row. Clicking on the dots will hide this panel, providing more viewing space for the page, and clicking on them again will make it reappear.
+  - From the image view you can expand to full screen using the full screen window tooltip.  Additional functions, such as zoom and annotation, are available in the full screen view.
+
+## Image 10 - FullScreenButton
+
+-
+  -
+    - From full screen you can return to the regular image view by clicking on the full screen window tooltip again, or by hitting the &#39;esc&#39; key.
+
+## Image 11 - FromFullScreen
+
+- --On the image view (in regular or full screen mode), you can deep zoom on the page image.  Hover on the portion of the page to which you want to zoom, and scroll with your mouse wheel to zoom in.
+
+## Image 12 – DeepZoom
+
+-
+  - You can also click the plus and minus buttons and directional arrows to navigate in deep zoom.  Click the plus button to zoom in, and the directional arrows to navigate around the page image.
+
+## Image 13 – NavigationTools
+
+-
+  -
+    - The &#39;home&#39; icon in the center of the directional arrows will reset the page zoom out to the full page for you.
+  - You can annotate when fully zoomed on a page image.  This allows you to draw tighter annotation shapes around details in complicated pages. These annotations then appear small and precise when zoomed out.
+
+##  Image 14 and 15 – AnnotateDeepZoom and OnceZoomedOut
+
+- --When you are browsing a volume, whether in gallery thumbnail or image view, you will see a side bar on the right side of the page.  This side bar includes important metadata, as well as additional functions for your Readux experiences.  The side bar is split up into four sections: search this volume, basic information, actions, and urls:
+  - &quot;Search this volume&quot;:
+    - The search bar appears at the top of the right side-panel.
+    - You can click on the search bar and type in a word or multiple words to search in the text.
+
+## Image 16 - SearchBar
+
+-
+  -
+    - Keep in mind that the text for these volumes that you are searching comes from OCR. That means that in some cases there may be spelling errors, and the search will not recognize alternate spellings.
+    - Search will show you the number of results per page (listed as &quot;Canvas&quot;, as pages searched will include all canvases listed in the manifest, including the covers and other non-numbered pages), ordered by canvas order (page number).  In a second tab it will show results in your own annotations, ordered by relevance.
+
+## Image 17 - SearchResults
+
+-
+  - Basic Information:
+    - The next section down in the right sidebar is the &quot;Basic Information&quot; section.  This section includes the metadata about the volume being browsed.
+
+## Image 18 - BasicInfo
+
+-
+  -
+    - If you have already created annotations on this volume, the top element under &quot;Basic Information&quot; will show the number of Annotations on the entire manifest (that you have personally created) and the number of Annotations on the page (that you have personally created).
+
+## Image 19 - AnnotationsInVol
+
+-
+  -
+    - Then the metadata section includes the Author(s) of the volume, the Publication Date, the Collection(s) to which the volume has been assigned within Readux, the Publisher of the volume, and a summary field that includes descriptive information.
+  - Actions:
+    - The third section on the right sidebar is the Actions section, which includes actions that you can take to further explore the book.
+
+## Image 20 - Actions
+
+-
+  -
+    - From this section you can choose links that take you to more resources.
+    - First, you can view the PDF of the volume that you are browsing.
+    - Second, you can export a citation in RIS format. Major reference/citation manager applications, like Zotero, Citavi, Mendeley, and EndNote can export and import citations in this format.
+    - Then, only if you have created personal annotations, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can export a IIIF bundle, or Jekyll site \&lt;link to export information\&gt;.
+    - Finally, you will see a &quot;Send to Voyant&quot; button, which creates a plain text corpus from the volume&#39;s OCR data and exports it directly to Voyant-tools, a web-based text analysis and reading environment, through which you can explore themes in the text.
+  - URLs:
+    - The final section in the right sidebar is the &quot;URLs&quot; section, where you will find stable URLs that you can use for referencing sections of the volume, or linking back to them.  The links will update as you navigate the volume, and all are equiped with a &quot;Copy&quot; button that you can use to copy the link quickly for reference.
+
+## Image 21 - URLs
+
+-
+  -
+    - The first link takes you to the IIIF manifest of the volume that you are browsing.
+    - The second link takes you to the collection manifest for the collection in which this volume is placed on Readux.
+    - The third link is the stable volume URL for the full volume that you are browsing.
+    - The fourth link is the stable URL for the canvas manifest data related to the page which you are viewing.
+    - Finally, the last link is the stable page URL for the page you are viewing.
+    - The fourth and final links will only show when you are in Image/Page view, and will not show when you are in the Gallery/Thumbnail view of the whole volume.
 
 # Annotation
 
