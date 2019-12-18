@@ -73,11 +73,13 @@ Readux offers users two ways to browse digitized works: collections, and volumes
   - Finally, you need to agree to the Readux privacy statement and Terms of Use.
   - Once you click Sign Up, you will need to confirm your account by clicking a confirmation link that will be sent to the e-mail address associated with your account (the e-mail address in the E-mail field).  The confirmation e-mail will say the following:
 
-``` Hello from Readux!
+``` 
+Hello from Readux!
 
-You&#39;re receiving this e-mail because user \&lt;your username\&gt; has given yours as an e-mail address to connect their account.
+You're receiving this e-mail because user _**your username**_ has given yours as an e-mail address to connect their account.
 
-To confirm this is correct, go to \&lt;link\&gt;.```
+To confirm this is correct, go to _**link**_.
+```
 
 -
   -
