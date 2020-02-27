@@ -103,10 +103,10 @@ You can log into Readux using a variety of third-party authorized accounts: Face
 
 # Browsing Volumes
 
-- In Readux you can browse the [volumes](https://github.com/ecds/readux/wiki/User-Manual#what-are-volumes) and [collections](https://github.com/ecds/readux/wiki/User-Manual#what-are-collections) organized by the Readux site's administrators.
+In Readux you can browse the [volumes](https://github.com/ecds/readux/wiki/User-Manual#what-are-volumes) and [collections](https://github.com/ecds/readux/wiki/User-Manual#what-are-collections) organized by the Readux site's administrators.
 
 ![Sort Buttons](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SortButtons.png "Sort Buttons")
-You can sort a Collection page, or the All Volumes page, ascending or descending, by 
+You can sort the volumes listed on a Collection page, or the All Volumes page, ascending or descending, by 
 - Title, 
 - Author,
 - Date Published, or
@@ -126,7 +126,7 @@ To view and browse and individual volume, click on the thumbnail image or the ti
     - You can toggle the row of thumbnails at the bottom by clicking on the three white dots in the center above the row. Clicking on the dots will hide this panel, providing more viewing space for the page. Clicking again will make the row of thumbnails reappear.
   - From the image view you can expand to full screen using the full screen window tooltip.
 ![Full Screen Button](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FullScreenButton.png "Full Screen Button")
-- From full screen you can return to the regular image view by clicking on the full screen window tooltip again, or by hitting the &#39;esc&#39; key.
+- From full screen you can return to the regular image view by clicking on the full screen window tooltip again, or by hitting the `esc` key.
 ![From Full Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FromFullScreen.png "From Full Screen")
 - On the image view (in regular or full screen mode), you can deep zoom on the page image. Hover on the portion of the page to which you want to zoom, and scroll with your mouse wheel to zoom in.
 ![Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_DeepZoom.png "Deep Zoom")
@@ -135,55 +135,68 @@ To view and browse and individual volume, click on the thumbnail image or the ti
 - The &#39;home&#39; icon in the center of the directional arrows will reset the page zoom out to the full page for you.
 
 ## Book Information Panel
-- When you are browsing a volume, whether in gallery thumbnail or image view, you will see a side bar on the right side of the page.  This side bar includes important metadata, as well as additional functions for your Readux experiences.  The side bar is split up into four sections: search this volume, basic information, actions, and urls:
-  - &quot;Search this volume&quot;:
-    - The search bar appears at the top of the right side-panel.
-    - You can click on the search bar and type in a word or multiple words to search in the text.
+On a volume's landing page, a side bar to the right of the screen includes important information about the book and additional Readux functions.  The side bar is split up into four sections: 
+* Search this volume
+* Basic information
+* Actions, and 
+* URLs
+
+### Search this Volume
+
+The search bar appears at the top of the right side-panel. You can click on the search bar and type in a word or multiple words to search the full text of the book you are viewing.
 
 ![Search Bar](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SearchBar.png "Search Bar")
 
-- Keep in mind that the text for these volumes that you are searching comes from OCR. That means that in some cases there may be spelling errors, and the search will not recognize alternate spellings.
-    - Search will show you the number of results per page (listed as &quot;Canvas&quot;, as pages searched will include all canvases listed in the manifest, including the covers and other non-numbered pages), ordered by canvas order (page number).  In a second tab it will show results in your own annotations, ordered by relevance.
+**Note:** in most cases, the text you will be searching was generated using optical character recognition (OCR), a process by which software algorithmically translates a page image into text. OCR is unlikely to be completely accurate and in most cases will not have been manually reviewed or corrected.
 
+Search results will appear beneath the search bar.
+* Search results are organized by "canvas," a term for each page or other image in the book, including covers and other non-numbered pages.
+* Results will also note the number of times the search term appeared on each page.
+* A second tab will list results in your own annotations, ordered by relevance.
 ![Search Results](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SearchResults.png "Search Results")
 
-## Basic Information:
-- The next section down in the right sidebar is the &quot;Basic Information&quot; section.  This section includes the metadata about the volume being browsed.
+## Basic Information
+The next section down in the right sidebar is the &quot;Basic Information&quot; section. This section includes metadata about the volume you are browsing.
 
 ![Basic Info](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_BasicInfo.png "Basic Info")
 
-- If you have already created annotations on this volume, the top element under &quot;Basic Information&quot; will show the number of Annotations on the entire manifest (that you have personally created) and the number of Annotations on the page (that you have personally created).
+If you have already created annotations on this volume, the top element under &quot;Basic Information&quot; will show the number of Annotations on the entire manifest (that you have personally created) and the number of Annotations on the page (that you have personally created).
 
 ![Annotations In Vol](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_AnnotationsInVol.png "Annotations In Vol")
 
-- Then the metadata section includes the Author(s) of the volume, the Publication Date, the Collection(s) to which the volume has been assigned within Readux, the Publisher of the volume, and a summary field that includes descriptive information.
+The basic information section also includes:
+- The Author(s) of the volume, 
+- The Publication Date, 
+- The Collection(s) to which the volume has been assigned within Readux, 
+- The Publisher of the volume, and
+- A summary field that includes descriptive information.
  
-## Actions:
-- The third section on the right sidebar is the Actions section, which includes actions that you can take to further explore the book.
-
+## Actions
+The third section on the right sidebar is the Actions section, which includes actions that you can take to further explore the book.
 ![Actions](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_Actions.png "Actions")
 
-- From this section you can choose links that take you to more resources.
-    - First, you can view the PDF of the volume that you are browsing.
-    - Second, you can export a citation in RIS format. Major reference/citation manager applications, like Zotero, Citavi, Mendeley, and EndNote can export and import citations in this format.
-    - Then, only if you have created personal annotations, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can export a IIIF bundle, or Jekyll site **link to export information**.
-    - Finally, you will see a _Send to Voyant_ button, which creates a plain text corpus from the volume's OCR data and exports it directly to Voyant-tools, a web-based text analysis and reading environment, through which you can explore themes in the text.
-## URLs:
+- You can view the PDF of the volume that you are browsing.
+- You can export a citation in RIS format. Major reference/citation manager applications, like Zotero, Citavi, Mendeley, and EndNote can export and import citations in this format.
+- If you have created annotations on the book you are viewing, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can export a IIIF bundle, or Jekyll site **link to export information**.
+- You can perform explore themes in book's text by clicking on the "Send to Voyant" link, which creates a plain text corpus from the volume's OCR data and exports it directly to Voyant-tools, a web-based text analysis and reading environment.
 
-- The final section in the right sidebar is the "URLs" section, where you will find stable URLs that you can use for referencing sections of the volume, or linking back to them.  The links will update as you navigate the volume, and all are equipped with a "Copy" button that you can use to copy the link quickly for reference.
+## URLs
+
+The final section in the right sidebar is the "URLs" section, where you will find stable URLs that you can use for referencing sections of the volume, or linking back to them. Use the "copy" button beside any of these links to quickly copy the associated URL for reference.
 
 ![URLs](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_URLs.png "URLs")
 
-- The first link takes you to the IIIF manifest of the volume that you are browsing.
-    - The second link takes you to the collection manifest for the collection in which this volume is placed on Readux.
-    - The third link is the stable volume URL for the full volume that you are browsing.
-    - The fourth link is the stable URL for the canvas manifest data related to the page which you are viewing.
-    - Finally, the last link is the stable page URL for the page you are viewing.
-    - The fourth and final links will only show when you are in Image/Page view, and will not show when you are in the Gallery/Thumbnail view of the whole volume.
+- The first link takes you to the [IIIF manifest](https://github.com/ecds/readux/wiki/User-Manual#readux-and-iiif) of the volume that you are browsing.
+- The second link takes you to the collection manifest for the collection of which this volume is a part on Readux.
+- The third link is the stable volume URL for the full volume that you are browsing.
+- The fourth link is the stable URL for the canvas manifest data related to the page which you are viewing.
+- The fifth link is the stable page URL for the page you are viewing.
+
+Since they pertain to an individual page of a book, the fourth and fifth links will only show when you are browsing a single book page, but not when you are viewing the volume's thumbnail gallery.
 
 # Annotation
 
-To annotate volumes in Readux, you need to be logged in. Otherwise, you will only have access to the pointer tooltip in the upper left corner of the viewer:
+To annotate volumes in Readux, you need to be [logged in](https://github.com/ecds/readux/wiki/User-Manual#logging-in). Otherwise, you will only have access to the pointer tooltip in the upper left corner of the viewer:
 
 ![Logged Out Tooltips](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_two_tooltips.png "Logged Out Tooltips")
 
