@@ -155,7 +155,7 @@ Search results will appear beneath the search bar.
 * A second tab will list results in your own annotations, ordered by relevance.
 ![Search Results](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SearchResults.png "Search Results")
 
-## Basic Information
+### Basic Information
 The next section down in the right sidebar is the &quot;Basic Information&quot; section. This section includes metadata about the volume you are browsing.
 
 ![Basic Info](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_BasicInfo.png "Basic Info")
@@ -171,7 +171,7 @@ The basic information section also includes:
 - The Publisher of the volume, and
 - A summary field that includes descriptive information.
  
-## Actions
+### Actions
 The third section on the right sidebar is the Actions section, which includes actions that you can take to further explore the book.
 ![Actions](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_Actions.png "Actions")
 
@@ -180,7 +180,7 @@ The third section on the right sidebar is the Actions section, which includes ac
 - If you have created annotations on the book you are viewing, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can [export](https://github.com/ecds/readux/wiki/User-Manual#export) a IIIF bundle, or Jekyll site.
 - You can perform explore themes in book's text by clicking on the "Send to Voyant" link, which creates a plain text corpus from the volume's OCR data and exports it directly to Voyant-tools, a web-based text analysis and reading environment.
 
-## URLs
+### URLs
 
 The final section in the right sidebar is the "URLs" section, where you will find stable URLs that you can use for referencing sections of the volume, or linking back to them. Use the "copy" button beside any of these links to quickly copy the associated URL for reference.
 
