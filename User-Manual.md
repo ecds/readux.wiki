@@ -34,7 +34,7 @@ Clicking on the collections link takes users to a page featuring all the site&#3
 Click on the entry for a collection to visit the landing page for that collection and browse the volumes it contains.
 
 ### Browsing Collections
-![Collection Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_collection_landing_page.png "Collection Landing Page")
+![Collection Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_collection_landing.png "Collection Landing Page")
 Clicking on a featured collection on the home page, or a collection on the collections page takes a user to the landing page for that collection, where a user can learn more about the collection and browse its contents.
 
 Each collection page includes general information about the collection including a title, image, and short description describing the collection. Each collection page also includes information about each volume the collection contains: an image, the title of the volume, and publication information such as the author, publication date, publisher, and city, and when the volume was added to Readux.
@@ -68,46 +68,34 @@ Readux also creates a new IIIF manifest for the work that references the origina
 
 ![Login Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_homepage_login.png "Login Screen")
 
-Logging into Readux unlocks additional functionality.  With a user account you gain access to the full set of Readux functions, including annotation and export.
-In addition to browsing and reading volumes with deep zoom, with an account you can annotate the volumes. You can add notes to the images and/or text on each page of a volume.  For more details on how to annotate see \&lt;add link to below with how to annotate\&gt;.
-  - Also, with a user account you can export your annotations and volumes that you annotate in multiple formats.  You will be able to preserve your annotations in a IIIF bundle or share them by means of a Jekyll website.  Readux allows you to either download the Jekyll website (for use on any hosting platform of your choice) or to export directly to a free GitHub pages website (with an authorized GitHub account).  For more details see \&lt;add link to below with how to export\&gt;.
-- Start by clicking on the Login icon in the top right corner.
+Logging into Readux unlocks additional functionality: annotation and export. When logged in through a Readux user account you can:
+- Annotate: add notes to the images and/or text on each page of a volume.  For more details on how to annotate see \&lt;add link to below with how to annotate\&gt;.
+- Export: publish or download your annotations and volumes that you annotate. You can download them for preservation in a IIIF bundle or share them as a Jekyll website. For more details see \&lt;add link to below with how to export\&gt;.
 
+You can log into Readux using a variety of third-party authorized accounts (Facebook, GitHub, Google, and Twitter). Readux uses your third-party account id only to secure your Readux experience. Readux gains access to your basic profile information (username and email address), but does not otherwise use your account. The security token provided by your account secures your Readux login. (Logging in with GitHub has the benefit of allowing direct export of annotated Readux editions to a GitHub Pages–hosted Jekyll website. If you log in with another third party account, you will need to download the Jekyll site and separately upload it to GitHub or another hosting platform.)
+
+## Creating Your Account
+- Click on the icon in the top right corner of any page on the Readux site. This will direct you to the Sign In page, which lists your login options.
 ![Sign In Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SignIn.png "Sign In Screen")
-
-- Clicking on Login will direct you to the Sign In page, which lists your login options.
-  - You can log into Readux using a variety of third-party authorized accounts (currently Facebook, GitHub, Google/Gmail, and Twitter). These will be listed once you click Login, and you can choose your preferred third-party account.  Readux uses your third-party account id only to secure your Readux experience.  Readux gains access to your basic profile information (username and email address), but does not otherwise use your account.  The security token provided by your account secures your Readux login.
-    - Click on your preferred third-party account and log in through its provided menu.
-    - In Readux Beta 2.0 logging in with Github has the added benefit of allowing direct export of annotated Readux editions to a Github Pages hosted Jekyll website on your account.  If you log in with another third party account, you will need to download the Jekyll site and separately upload it to Github (or another hosting platform).
+- Click on your preferred third-party account and log in through its provided menu.
 - Logging into your account the first time will redirect you to the Sign Up page
 
 ![Sign Up Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SignUp.png "Sign Up Screen")
 
-- The E-mail and Username fields will already be populated by your account information, but you can change them.
-    - The Username field will be your login in the future (through the Login button and third-party link on the Sign up page).
-    - The e-mail address that you enter in the E-mail field or that was pre-populated from your third-party account will get the confirmation link for your sign up and confirmation e-mails if you export editions. You will be able to change your e-mail address at any time later.
-  - The &quot;User Name to associate with Annotations&quot; field is a field with the name that you would want displayed as a signature on your annotations in Readux.  This could be a full name, initials, last name, etc.  This name can also be changed later.
+  - For the **E-mail** field, the address that you enter (or that was pre-populated from your third-party account) will receive a confirmation link during the sign-up process and will receive messages when you export Readux editions. You can change your e-mail address later.
+  - You will use your **Username** to log in to Readux in the future.
+  - For &quot;User Name to associate with Annotations&quot;, enter the name that you would want displayed as a signature on your annotations in Readux. This could be your full name, initials, surname, or an alias. You can change this name later.
   - Finally, you need to agree to the Readux privacy statement and Terms of Use.
-  - Once you click Sign Up, you will need to confirm your account by clicking a confirmation link that will be sent to the e-mail address associated with your account (the e-mail address in the E-mail field).  The confirmation e-mail will say the following:
-
-``` 
-Hello from Readux!
-
-You're receiving this e-mail because user <your username> has given yours as an e-mail address to connect their account.
-
-To confirm this is correct, go to <link>.
-```
-
-- If you do not see this e-mail, please check your SPAM folder!
+- Once you click "Sign Up," look for a message with a confirmation link at the e-mail address associated with your account.
+  - If you do not see this e-mail, please check your spam folder!
   - The link will take you to a page within Readux asking you to click a &quot;confirm&quot; button.
   - Once you confirm your e-mail address, your account is complete!  You now have the ability to annotated and export editions!
-- Once logged in you can click on the &quot;My Account&quot; button at any time.
+
+Once logged in you can click on the &quot;My Account&quot; button at any time to view and update account information.
 
 ![My Account Button](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_MyAccountButton.png "My Account Button")
 
-- This button will you direct you to your &quot;My Account&quot; page.
-  - From the &quot;My Account&quot; page you can change your &quot;User Name to associate with Annotations&quot; through the &quot;My Profile&quot; button or your E-mail address through the &quot;My Email&quot; button.
-- If you are not logged in, you will only see the arrow under annotation tools.  Log in for the full set of tools.
+**Note:** You must be logged in to Readux to annotate or export. If you are not logged in, you will only see the arrow under annotation tools.  Log in for the full set of tools.
 
 ![Not Logged In](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_NotLoggedIn.png "Not Logged In")
 
