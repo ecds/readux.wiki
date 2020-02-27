@@ -75,8 +75,8 @@ Readux also creates a new IIIF manifest for the work that references the origina
 ![Login Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_homepage_login.png "Login Screen")
 
 Logging into Readux unlocks additional functionality: annotation and export. When logged in through a Readux user account you can:
-- Annotate: add notes to the images and/or text on each page of a volume.  For more details on how to annotate see \&lt;add link to below with how to annotate\&gt;.
-- Export: publish or download your annotations and volumes that you annotate. You can download them for preservation in a IIIF bundle or share them as a Jekyll website. For more details see \&lt;add link to below with how to export\&gt;.
+- [Annotate](https://github.com/ecds/readux/wiki/User-Manual#annotation): add notes to the images and/or text on each page of a volume.
+- [Export](https://github.com/ecds/readux/wiki/User-Manual#export): publish or download your annotations and volumes that you annotate. You can download them for preservation in a IIIF bundle or share them as a Jekyll website.
 
 You can log into Readux using a variety of third-party authorized accounts: Facebook, GitHub, Google, and Twitter. Readux gains access to your basic third-party profile information only to secure your Readux experience and does not otherwise use your account. The security token provided by your account secures your Readux login. Logging in with GitHub allows direct export of annotated Readux editions to a GitHub Pages–hosted Jekyll website. If you log in with another third party account, you will need to download the Jekyll site and separately upload it to GitHub or another hosting platform.
 
@@ -122,7 +122,7 @@ To view and browse and individual volume, click on the thumbnail image or the ti
 ![Gallery Thumbnail View](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_GalleryTumbnailView.png "Gallery Thumbnail View")
 - The image view shows an individual page, as well as a row of thumbnails at the bottom of the surrounding pages.
 ![Image View](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ImageView.png "Image View")
-- From this view you can annotate the volume \&lt;link to annotate\&gt; or deep zoom on the image \&lt;link to deep zoom\&gt;.
+- From this view you can [annotate the volume](https://github.com/ecds/readux/wiki/User-Manual#annotation) or zoom in on the image.
     - You can toggle the row of thumbnails at the bottom by clicking on the three white dots in the center above the row. Clicking on the dots will hide this panel, providing more viewing space for the page. Clicking again will make the row of thumbnails reappear.
   - From the image view you can expand to full screen using the full screen window tooltip.
 ![Full Screen Button](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FullScreenButton.png "Full Screen Button")
@@ -177,7 +177,7 @@ The third section on the right sidebar is the Actions section, which includes ac
 
 - You can view the PDF of the volume that you are browsing.
 - You can export a citation in RIS format. Major reference/citation manager applications, like Zotero, Citavi, Mendeley, and EndNote can export and import citations in this format.
-- If you have created annotations on the book you are viewing, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can export a IIIF bundle, or Jekyll site **link to export information**.
+- If you have created annotations on the book you are viewing, you will see an &quot;Export Annotations&quot; button that will take you to another page from which you can [export](https://github.com/ecds/readux/wiki/User-Manual#export) a IIIF bundle, or Jekyll site.
 - You can perform explore themes in book's text by clicking on the "Send to Voyant" link, which creates a plain text corpus from the volume's OCR data and exports it directly to Voyant-tools, a web-based text analysis and reading environment.
 
 ## URLs
