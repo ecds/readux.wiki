@@ -33,7 +33,7 @@ Clicking on the collections link takes users to a page featuring all the site&#3
 
 Click on the entry for a collection to visit the landing page for that collection and browse the volumes it contains.
 
-### Browsing Collections
+### Collection Landing Page
 Clicking on a featured collection on the home page, or a collection on the collections page takes a user to the landing page for that collection, where a user can learn more about the collection and browse its contents.
 ![Collection Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_collection_landing.png "Collection Landing Page")
 
@@ -50,7 +50,7 @@ There are multiple ways to access volumes.
 - From the home page users can also click on the &quot;Volumes&quot; link in thenavigation menu at the top of the page.
 - Users can also access volumes by clicking on the entry for a volume in the list on a collection landing page in which the volume is included.
 
-### Browsing Volumes
+### Volume Landing Page
 Clicking on a volume brings up a landing page for the volume that provides information about the digitized work it represents and enables browsing and annotation.
 ![Volume Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_volume_landing_page.png "Volume Landing Page")
 
@@ -78,16 +78,14 @@ Logging into Readux unlocks additional functionality: annotation and export. Whe
 - Annotate: add notes to the images and/or text on each page of a volume.  For more details on how to annotate see \&lt;add link to below with how to annotate\&gt;.
 - Export: publish or download your annotations and volumes that you annotate. You can download them for preservation in a IIIF bundle or share them as a Jekyll website. For more details see \&lt;add link to below with how to export\&gt;.
 
-You can log into Readux using a variety of third-party authorized accounts (Facebook, GitHub, Google, and Twitter). Readux uses your third-party account id only to secure your Readux experience. Readux gains access to your basic profile information (username and email address), but does not otherwise use your account. The security token provided by your account secures your Readux login. (Logging in with GitHub has the benefit of allowing direct export of annotated Readux editions to a GitHub Pages–hosted Jekyll website. If you log in with another third party account, you will need to download the Jekyll site and separately upload it to GitHub or another hosting platform.)
+You can log into Readux using a variety of third-party authorized accounts: Facebook, GitHub, Google, and Twitter. Readux gains access to your basic third-party profile information only to secure your Readux experience and does not otherwise use your account. The security token provided by your account secures your Readux login. Logging in with GitHub allows direct export of annotated Readux editions to a GitHub Pages–hosted Jekyll website. If you log in with another third party account, you will need to download the Jekyll site and separately upload it to GitHub or another hosting platform.
 
 ## Creating Your Account
 - Click on the icon in the top right corner of any page on the Readux site. This will direct you to the Sign In page, which lists your login options.
 ![Sign In Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SignIn.png "Sign In Screen")
 - Click on your preferred third-party account and log in through its provided menu.
 - Logging into your account the first time will redirect you to the Sign Up page
-
 ![Sign Up Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SignUp.png "Sign Up Screen")
-
   - For the **E-mail** field, the address that you enter (or that was pre-populated from your third-party account) will receive a confirmation link during the sign-up process and will receive messages when you export Readux editions. You can change your e-mail address later.
   - You will use your **Username** to log in to Readux in the future.
   - For &quot;User Name to associate with Annotations&quot;, enter the name that you would want displayed as a signature on your annotations in Readux. This could be your full name, initials, surname, or an alias. You can change this name later.
@@ -96,61 +94,47 @@ You can log into Readux using a variety of third-party authorized accounts (Face
   - If you do not see this e-mail, please check your spam folder!
   - The link will take you to a page within Readux asking you to click a &quot;confirm&quot; button.
   - Once you confirm your e-mail address, your account is complete!  You now have the ability to annotated and export editions!
-
-Once logged in you can click on the &quot;My Account&quot; button at any time to view and update account information.
-
+- Once logged in you can click on the &quot;My Account&quot; button at any time to view and update account information.
 ![My Account Button](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_MyAccountButton.png "My Account Button")
 
 **Note:** You must be logged in to Readux to annotate or export. If you are not logged in, you will only see the arrow under annotation tools.  Log in for the full set of tools.
 
 ![Not Logged In](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_NotLoggedIn.png "Not Logged In")
 
-# Browsing Volumes:
+# Browsing Volumes
 
-- In Readux you can browse the volumes and collections \&lt;add link to What are collections and What are volumes above\&gt; curated on your Readux instance.
+- In Readux you can browse the [volumes](https://github.com/ecds/readux/wiki/User-Manual#what-are-volumes) and [collections](https://github.com/ecds/readux/wiki/User-Manual#what-are-collections) organized by the Readux site's administrators.
 
 ![Sort Buttons](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SortButtons.png "Sort Buttons")
+You can sort a Collection page, or the All Volumes page, ascending or descending, by 
+- Title, 
+- Author,
+- Date Published, or
+- Date Added.
 
-- You can sort a Collection page, or the All Volumes page, ascending or descending, by Title, Author, Date Published, or Date Added.
-  - To view and browse and individual volume, click on the thumbnail image or the title of the volume.
+To view and browse and individual volume, click on the thumbnail image or the title of the volume.
 
-## Page Views:
+## Browsing Options
 
 - Each volume contains two primary views, the individual page &quot;image view&quot; and the gallery &quot;thumbnails view&quot;.  You can toggle between them using the view tooltip.
-
 ![Toggle Views](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ToggleViews.png "Toggle Views")
-
 - The gallery thumbnail view allows you to browse all the pages of the volume in small thumbnails to find the section you want.  Click on an individual thumbnail to go to that page in the image view.
-
 ![Gallery Thumbnail View](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_GalleryTumbnailView.png "Gallery Thumbnail View")
-
 - The image view shows an individual page, as well as a row of thumbnails at the bottom of the surrounding pages.
-
 ![Image View](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ImageView.png "Image View")
-
 - From this view you can annotate the volume \&lt;link to annotate\&gt; or deep zoom on the image \&lt;link to deep zoom\&gt;.
-    - You can toggle the row of thumbnails at the bottom by clicking on the three white dots in the center above the row. Clicking on the dots will hide this panel, providing more viewing space for the page, and clicking on them again will make it reappear.
-  - From the image view you can expand to full screen using the full screen window tooltip.  Additional functions, such as zoom and annotation, are available in the full screen view.
-
+    - You can toggle the row of thumbnails at the bottom by clicking on the three white dots in the center above the row. Clicking on the dots will hide this panel, providing more viewing space for the page. Clicking again will make the row of thumbnails reappear.
+  - From the image view you can expand to full screen using the full screen window tooltip.
 ![Full Screen Button](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FullScreenButton.png "Full Screen Button")
-
 - From full screen you can return to the regular image view by clicking on the full screen window tooltip again, or by hitting the &#39;esc&#39; key.
-
 ![From Full Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FromFullScreen.png "From Full Screen")
-
-- On the image view (in regular or full screen mode), you can deep zoom on the page image.  Hover on the portion of the page to which you want to zoom, and scroll with your mouse wheel to zoom in.
-
+- On the image view (in regular or full screen mode), you can deep zoom on the page image. Hover on the portion of the page to which you want to zoom, and scroll with your mouse wheel to zoom in.
 ![Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_DeepZoom.png "Deep Zoom")
-
 - You can also click the plus and minus buttons and directional arrows to navigate in deep zoom.  Click the plus button to zoom in, and the directional arrows to navigate around the page image.
-
 ![Navigation Tools](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_NavigationTools.png "Navigation Tools")
-
 - The &#39;home&#39; icon in the center of the directional arrows will reset the page zoom out to the full page for you.
-  - You can annotate when fully zoomed on a page image.  This allows you to draw tighter annotation shapes around details in complicated pages. These annotations then appear small and precise when zoomed out.
 
-![Annotate Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_AnnotateDeepZoom.png "Annotate Deep Zoom") ![Once Zoomed Out](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_OnceZoomedOut.png "Once Zoomed Out")
-
+## Book Information Panel
 - When you are browsing a volume, whether in gallery thumbnail or image view, you will see a side bar on the right side of the page.  This side bar includes important metadata, as well as additional functions for your Readux experiences.  The side bar is split up into four sections: search this volume, basic information, actions, and urls:
   - &quot;Search this volume&quot;:
     - The search bar appears at the top of the right side-panel.
@@ -217,6 +201,10 @@ Once a page region or text portion is selected, an annotation window will appear
 ![Annotation Window](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_anno_window.png "Annotation Window")
 
 You can embed an image or a video by clicking on the appropriate icon in the annotation window and supply a link to where the image or video is served from. Readux does not enable upload of images so you will need ensure your content is hosted somewhere that can be accessed via link.
+
+
+  - You can annotate when fully zoomed on a page image. This allows you to draw accurate shapes around details in complicated pages that you wish to annotate.
+![Annotate Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_AnnotateDeepZoom.png "Annotate Deep Zoom") 
 
 A future release of Readux will enable the use of tags attached to annotations.
 
