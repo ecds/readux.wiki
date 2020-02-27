@@ -23,7 +23,7 @@ Readux offers users two ways to browse digitized works: collections, and volumes
 Collections in Readux are selections of digitized books organized around a theme by site administrators. Readux sites can include many, few, or even no collections, and volumes can feature in more than one collection.
 
 From the home page of a Readux site, users can access collections in two ways.
-![Readux Homepage](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_homepage.png "Readux Homepage")
+![Readux Homepage](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_homepage_collections.png "Readux Homepage")
 - By clicking on a &quot;featured collection&quot;—a collection the site&#39;s administrators have chosen to emphasize—at the top of the site&#39;s right-hand column.
 - By clicking on the &quot;Collections&quot; link in the site&#39;s navigation menu at the top of the page.
 
@@ -66,7 +66,7 @@ Readux also creates a new IIIF manifest for the work that references the origina
 
 # Logging In
 
-![Login Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_Login.png "Login Screen")
+![Login Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_homepage_login.png "Login Screen")
 
 Logging into Readux unlocks additional functionality.  With a user account you gain access to the full set of Readux functions, including annotation and export.
 In addition to browsing and reading volumes with deep zoom, with an account you can annotate the volumes. You can add notes to the images and/or text on each page of a volume.  For more details on how to annotate see \&lt;add link to below with how to annotate\&gt;.
