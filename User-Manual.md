@@ -127,6 +127,7 @@ To view and browse and individual volume, click on the thumbnail image or the ti
   - From the image view you can expand to full screen using the full screen window tooltip.
 ![Full Screen Button](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FullScreenButton.png "Full Screen Button")
 - From full screen you can return to the regular image view by clicking on the full screen window tooltip again, or by hitting the `esc` key.
+
 ![From Full Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FromFullScreen.png "From Full Screen")
 - On the image view (in regular or full screen mode), you can deep zoom on the page image. Hover on the portion of the page to which you want to zoom, and scroll with your mouse wheel to zoom in.
 ![Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_DeepZoom.png "Deep Zoom")
@@ -153,6 +154,7 @@ Search results will appear beneath the search bar.
 * Search results are organized by "canvas," a term for each page or other image in the book, including covers and other non-numbered pages.
 * Results will also note the number of times the search term appeared on each page.
 * A second tab will list results in your own annotations, ordered by relevance.
+
 ![Search Results](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SearchResults.png "Search Results")
 
 ### Basic Information
@@ -173,6 +175,7 @@ The basic information section also includes:
  
 ### Actions
 The third section on the right sidebar is the Actions section, which includes actions that you can take to further explore the book.
+
 ![Actions](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_Actions.png "Actions")
 
 - You can view the PDF of the volume that you are browsing.
@@ -204,19 +207,28 @@ Once logged in, users can see the full range of annotation tooltips:
 
 ![All Tooltips](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_all_tooltips.png "All Tooltips")
 
-To perform an annotation, select the appropriate tooltip and then click and drag on the image to select either a region of the page or the text. Readux offers a range of tooltips for annotating a page region: rectangle, circle, freeform, polygon and point selectors. At the time of this writing, there is bug that causes all shape selectors to save as rectangles some of the time but this should be resolved in a future release.
+To create an annotation, select your tooltip of choice and then click and drag on the image to select either a region of the page or the text. Readux offers a range of tooltips for annotating a page region: 
+- rectangle, 
+- circle, 
+- freeform, 
+- polygon and 
+- point selectors. 
 
-Selecting text requires use of the OCR (optical character recognition) tooltip: ![OCR Tooltip](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ocr_tooltip.png "OCR Tooltip")
- After clicking on the tooltip, you can click and drag across the text to access the text data as it is overlaid on top of the page image. If you decide to cancel a selection, you may notice the text is still selected and you may be unable to select new text. To resolve this, simply click anywhere outside the viewer, re-select the OCR tooltip and begin annotating once more.
+Selecting text requires use of the OCR (optical character recognition) tooltip: 
 
-Once a page region or text portion is selected, an annotation window will appear. The annotation window supports rich text formatting as well as multimedia annotations.
+![OCR Tooltip](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ocr_tooltip.png "OCR Tooltip")
+
+After clicking on the tooltip, you can click and drag across the text you wish to annotate. This will select the corresponding text recognized by OCR for that page region.
+
+If you decide to cancel a selection, you may notice the text is still selected and you may be unable to select new text. To resolve this, simply click anywhere outside the viewer, re-select the OCR tooltip and begin annotating once more.
+
+Once a page region or text portion is selected, an annotation window will appear. The annotation window supports rich text formatting as well as multimedia annotations. You can save an annotation or cancel an annotation in process by clicking on the corresponding button.
 
 ![Annotation Window](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_anno_window.png "Annotation Window")
 
 You can embed an image or a video by clicking on the appropriate icon in the annotation window and supply a link to where the image or video is served from. Readux does not enable upload of images so you will need ensure your content is hosted somewhere that can be accessed via link.
 
-
-  - You can annotate when fully zoomed on a page image. This allows you to draw accurate shapes around details in complicated pages that you wish to annotate.
+To accurately annotate details on an image, try annotating when fully zoomed on that. This allows you to draw precise shapes around elements of complicated pages that you wish to annotate.
 ![Annotate Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_AnnotateDeepZoom.png "Annotate Deep Zoom") 
 
 A future release of Readux will enable the use of tags attached to annotations.
@@ -253,8 +265,6 @@ Exported volumes are complete websites all of the volume&#39;s pages and annotat
 
 ![Exported Website](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_export_website.png "Exported Website")
 
-To export a volume to GitHub, you simply need to provide a name for the code [repository](https://help.github.com/en/github/getting-started-with-github/github-glossary#repository). This name should be unique among the repositories under your account, otherwise you will encounter an error when trying to export. You can find a list under the &quot;Repositories&quot; tab on your Github profile page:
-
-![GitHub Repositories](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_repos.png "GitHub Repositories")
+To export a volume to GitHub, you simply need to provide a name for the code [repository](https://help.github.com/en/github/getting-started-with-github/github-glossary#repository). This name should be unique among the repositories under your account, otherwise you will encounter an error when trying to export. You can find a list under the &quot;Repositories&quot; tab on your GitHub profile page.
 
 You can easily [edit the content](https://help.github.com/en/github/managing-files-in-a-repository/editing-files-in-your-repository) of your exported site and after a brief period of time (typically 1-5 minutes), you will see the updated changes on your published site.
