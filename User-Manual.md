@@ -235,11 +235,11 @@ You can supply tags to an annotation in the “Add tags here…” section of th
 
 ![Annotation with Tags](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_tags.png "Annotation with Tags") 
 
-A future feature of Readux is the ability to add embed links to related pages in a volume to an annotation. A user will be able to perform a full-text search on the volume and select a relevant page to link to. The annotation will then contain a shortened link to that page.
-
 Once an annotation is complete, click on “Save” to save it in Readux. Alternatively, you can click “Cancel” to exit the annotation window without saving any changes. If you wish to change or remove an annotation after it has been saved, place your mouse over the highlighted text or page region and then click on either “Edit” or “Delete” as needed. Note that deleted annotations cannot be recovered. 
 
 ![Edit or Delete Annotation](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_edit_delete.png "Edit or Delete Annotation") 
+
+A future feature of Readux is the ability to add embed links to related pages in a volume to an annotation. A user will be able to perform a full-text search on the volume and select a relevant page to link to. The annotation will then contain a shortened link to that page.
 
 # Export
 
