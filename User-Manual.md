@@ -265,6 +265,8 @@ Publishing directly to Github requires that you are logged in using a GitHub acc
 
 After the export processes completes, a page will appear with two links. The first is the to the GitHub repository where all the code is stored. The second is link to your newly generated website.
 
+*Troubleshooting* - If you have recently changed your Github profile name, you will need to contact a Readux administrator to update your Readux account. Export will not work correctly with mismatched profile names, and you will get an empty Github Repository. If you try to export a volume, and get an empty Github Repository, check to make sure that you have not recently changed your Github Profile name.
+
 ![Export Links](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_export_links.png "Export Links")
 
 Exported volumes are complete websites all of the volume&#39;s pages and annotations. They use a left-side drawer for navigation:
