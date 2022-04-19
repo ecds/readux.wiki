@@ -52,12 +52,17 @@ There are multiple ways to access volumes.
 
 ### Volume Landing Page
 Clicking on a volume brings up a landing page for the volume that provides information about the digitized work it represents and enables browsing and annotation.
-![Volume Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_volume_landing_page.png "Volume Landing Page")
+![Volume Landing Page](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_volume_landing_page_update.png "Volume Landing Page")
 
 * Breadcrumbs at the top of the page offer links to the home page and, if the volume was accessed through a collection, the collections page and landing page for the collection in which the volume was accessed.
 * The volume&#39;s title appears beneath this.
 * An interface for browsing the volume&#39;s pages is beneath the title.
-* To the right of the browsing interface is a panel displaying:
+* You can click on the icon with three horizontal bars in the top right corner to expanding the sidebar with metadata information.
+
+![Volume Landing Page with Sidebar](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_volume_landing_page_sidebar_update.png "Volume Landing Page")
+
+* When the sidebar opens, it appears on the right of the browsing interface in a panel displaying:
+  * In volume search,
   * Basic information about the volumes, 
   * Links to take actions relating the volumes, and 
   * URLs for files and permanent links related to the volume.
