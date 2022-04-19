@@ -82,7 +82,7 @@ You can log into Readux using a variety of third-party authorized accounts: Face
 
 ## Creating Your Account
 - Click on the icon in the top right corner of any page on the Readux site. This will direct you to the Sign In page, which lists your login options.
-![Sign In Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SignIn.png "Sign In Screen")
+![Sign In Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_signInUpdate.png "Sign In Screen")
 - Click on your preferred third-party account and log in through its provided menu.
 - Logging into your account the first time will redirect you to the Sign Up page
 ![Sign Up Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_SignUp.png "Sign Up Screen")
@@ -120,19 +120,18 @@ To view and browse and individual volume, click on the thumbnail image or the ti
 ![Toggle Views](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ToggleViews.png "Toggle Views")
 - The gallery thumbnail view allows you to browse all the pages of the volume in small thumbnails to find the section you want.  Click on an individual thumbnail to go to that page in the image view.
 ![Gallery Thumbnail View](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_GalleryTumbnailView.png "Gallery Thumbnail View")
-- The image view shows an individual page, as well as a row of thumbnails at the bottom of the surrounding pages.
-![Image View](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ImageView.png "Image View")
+- The image view shows an individual page.
+![Image View](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_ImageViewUpdate.png "Image View")
 - From this view you can [annotate the volume](https://github.com/ecds/readux/wiki/User-Manual#annotation) or zoom in on the image.
-    - You can toggle the row of thumbnails at the bottom by clicking on the three white dots in the center above the row. Clicking on the dots will hide this panel, providing more viewing space for the page. Clicking again will make the row of thumbnails reappear.
   - From the image view you can expand to full screen using the full screen window tooltip.
 ![Full Screen Button](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FullScreenButton.png "Full Screen Button")
 - From full screen you can return to the regular image view by clicking on the full screen window tooltip again, or by hitting the `esc` key.
 
 ![From Full Screen](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_FromFullScreen.png "From Full Screen")
 - On the image view (in regular or full screen mode), you can deep zoom on the page image. Hover on the portion of the page to which you want to zoom, and scroll with your mouse wheel to zoom in.
-![Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_DeepZoom.png "Deep Zoom")
+![Deep Zoom](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_DeepZoomUpdate.png "Deep Zoom")
 - You can also click the plus and minus buttons and directional arrows to navigate in deep zoom.  Click the plus button to zoom in, and the directional arrows to navigate around the page image.
-![Navigation Tools](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_NavigationTools.png "Navigation Tools")
+![Navigation Tools](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_NavigationToolsUpdate.png "Navigation Tools")
 - The &#39;home&#39; icon in the center of the directional arrows will reset the page zoom out to the full page for you.
 
 ## Book Information Panel
