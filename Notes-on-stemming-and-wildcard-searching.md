@@ -1,3 +1,8 @@
+- Possible improvements to stemming and tokenization that I did not implement (because they will need a lot of fine tuning and/or inputting vocabularies manually):
+  - [Synonym tokenization](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-synonym-tokenfilter.html), which lets you define lists of synonyms to treat as matches
+  - [Stemmer overriding](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-stemmer-override-tokenfilter.html), which similarly lets you add custom entries for improved stemming
+  - [N-gram tokenization](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-ngram-tokenizer.html), which splits all text into tokens of between `min_gram` and `max_gram` letters
+
 - Wildcard search is possible, but not recommended for search performance at query time.
   - The search logic would have to change to accommodate this. It is also possible that this will mess with highlighting.
 
@@ -24,11 +29,6 @@
 
     It's possible this will also mess with highlighting or produce other weird results.
 
-
-- Possible improvements to stemming and tokenization that I did not implement (because they will need a lot of fine tuning and/or inputting vocabularies manually):
-  - [Synonym tokenization](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-synonym-tokenfilter.html), which lets you define lists of synonyms to treat as matches
-  - [Stemmer overriding](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-stemmer-override-tokenfilter.html), which similarly lets you add custom entries for improved stemming
-  - [N-gram tokenization](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-ngram-tokenizer.html), which splits all text into tokens of between `min_gram` and `max_gram` letters
 
 - Existing stemmers are algorithmic, meaning they try to guess stems, but miss some like "Rome" and "Roman". The only available alternative, a dictionary-based stemmer called [hunspell](https://www.elastic.co/guide/en/elasticsearch/reference/current/stemming.html#dictionary-stemmers), is [not available](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/custom-packages.html#custom-packages-gs) on AWS managed Elasticsearch. In order to use it, you'd have to move off the AWS managed instance.
 
