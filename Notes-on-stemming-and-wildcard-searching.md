@@ -4,8 +4,7 @@
   - [N-gram tokenization](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-ngram-tokenizer.html), which splits all text into tokens of between `min_gram` and `max_gram` letters
 
 - Wildcard search is possible, but not recommended for search performance at query time.
-  - The search logic would have to change to accommodate this. It is also possible that this will mess with highlighting.
-
+  - The search logic would have to change to accommodate this.
     Some possible changes, from this:
     ```py
     # apps/readux/views.py
