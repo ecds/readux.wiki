@@ -273,7 +273,7 @@ After the export processes completes, a page will appear with two links. The fir
 
 ![Export Links](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_export_links.png "Export Links")
 
-Exported volumes are complete websites all of the volume&#39;s pages and annotations. They use a left-side drawer for navigation:
+Exported volumes are complete websites all of the volume&#39;s pages and annotations. You can see an example exported volume with 30 pages of annotations [on GitHub Pages here](https://jcmundy.github.io/ReaduxIoExport_QuintiHoratii_Annotated30/) from [this GitHub Repository](https://github.com/jcmundy/ReaduxIoExport_QuintiHoratii_Annotated30). Exported volumes use a left-side drawer for navigation:
 
 ![Exported Website](https://raw.githubusercontent.com/ecds/guide-images/master/rdx_export_website.png "Exported Website")
 
