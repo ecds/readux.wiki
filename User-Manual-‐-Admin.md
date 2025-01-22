@@ -73,6 +73,7 @@ Go to Settings => Main menu in the Wagtail side menu, and select "Main menu". Se
 ![add-header-page-to-main-menu](https://github.com/ecds/guide-images/blob/master/add-to-menu.png?raw=true)
 
 Navigate back to "Pages" in the Wagtail side menu. Now go to the page you just created. Create a "Child page" under this page. Enter any content you want in this child page.  Make sure to go to "Promote" and select "Show in menus" and then publish when you are ready. Create as many child pages as desired under your new header page. Once they are all saved, they will show up in the dropdown menu!
+<br/>**Note** - if you already created the pages, and need to move them under a header page, you can select "More" and then "Move" under the page name in the Wagtail Pages menu.
 
 ![add-child-pages-under-header-page](https://github.com/ecds/guide-images/blob/master/add-child-pages.png?raw=true)
 
