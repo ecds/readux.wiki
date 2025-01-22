@@ -54,4 +54,29 @@ After you choose your page, you should see its title show up in the list on the 
 
 ![menu-example](https://github.com/user-attachments/assets/9993305f-d24c-4b27-9d1d-9b2c117e6dd3)
 
+### Creating a sub-menu:
+
+If you have multiple pages that you want to show as a sub-menu under one item in the main menu, you have to follow a few steps under pages and then "Main Menu". First, go to "Pages" in the Wagtail side menu. Then select your Root page, and create a child page. This page will be the header label in the main menu for your sub-menu.
+
+![add-a-child-page](https://github.com/ecds/guide-images/blob/master/child-page.png?raw=true)
+
+Choose to create a "content page".
+
+![choose-content-page](https://github.com/ecds/guide-images/blob/master/content-page.png?raw=true)
+
+Enter the title for this page. You only need a title, as this will not be a navigable page. It will only be a header under which your child pages will be in a dropdown. Make sure to go to "Promote" and check the box for "Show in menus" and then publish.
+
+![enter-title-information](https://github.com/ecds/guide-images/blob/master/title-the-page.png?raw=true)
+
+Go to Settings => Main menu in the Wagtail side menu, and select "Main menu". Select the "Add menu item" button at the bottom of the of the "Main menu" screen. Under "Link to an internal page" select the "Choose a page" button. Choose the page you just created. Make sure that the "Allow sub-menu for this item" is checked. Save the menu.
+
+![add-header-page-to-main-menu](https://github.com/ecds/guide-images/blob/master/add-to-menu.png?raw=true)
+
+Navigate back to "Pages" in the Wagtail side menu. Now go to the page you just created. Create a "Child page" under this page. Enter any content you want in this child page.  Make sure to go to "Promote" and select "Show in menus" and then publish when you are ready. Create as many child pages as desired under your new header page. Once they are all saved, they will show up in the dropdown menu!
+
+![add-child-pages-under-header-page](https://github.com/ecds/guide-images/blob/master/add-child-pages.png?raw=true)
+
+Dropdown menu:
+
+![dropdown-menu](https://github.com/ecds/guide-images/blob/master/dropdown-menu.png?raw=true)
 
